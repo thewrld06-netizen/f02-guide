@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FDNY F-02 Study Guide</title>
+<meta name="claude:search" content="An interactive study guide for the FDNY F-02 Certificate of Fitness, Fire Guard for Shelters, styled like fire-safety signage in red and safety yellow. It covers fire guard duties, hourly patrols, out-of-service systems, logbooks, alarms, sprinklers, standpipes, extinguishers and lithium-ion batteries with drawn diagrams, then offers flashcards and a timed 25-question practice exam. Similar to a certification prep app or a Quizlet deck.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Barlow:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a calm senior fire guard briefing a new one — plain, exact, every number testable
+   IDEA: the page behaves like a building's fire-safety board: red equipment cabinets, yellow caution tape, posted signs
+   PICTURE: a drawn extinguisher, pull station and exit sign; diagrams for heights, patrol clock and PASS
+   COLOUR and TYPE: fire-engine red field, safety yellow accent, charcoal; Barlow Condensed (equipment-label lettering) + Barlow
+   LAYOUT: red hero board, sticky tab strip, study sections, flashcards, timed exam */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#131212);--ink:light-dark(#171414,#efeceb);--mute:light-dark(#5a5251,#aaa2a0);--line:light-dark(#e6dfdd,#302b2a);--card:light-dark(#f6f2f1,#1d1a19);--red:light-dark(#c8102e,#8f0f22);--rk:#c8102e;--yel:#ffd100;--ok:light-dark(#11803f,#5fd38d);--bad:light-dark(#c62828,#ff7b72)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed",Barlow,sans-serif;font-weight:800;line-height:1.05;text-wrap:balance;margin:0}
+h2{font-size:clamp(32px,5.4vw,48px)}h3{font-size:22px;line-height:1.15}
+p{margin:.5em 0}.mute{color:var(--mute)}b{font-weight:700}
+.band{padding:clamp(28px,4vw,60px) max(5vw,16px)}.wrap{max-width:1180px;margin:0 auto}.alt{background:var(--card)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 20px;border-radius:10px;border:2px solid currentColor;background:none;color:inherit;font:700 16px Barlow,system-ui,sans-serif;cursor:pointer;text-decoration:none}
+.btn.solid{background:var(--yel);color:#171414;border-color:var(--yel)}
+.btn:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<filter id="sh" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="4" flood-opacity=".3"/></filter>
+<symbol id="c-a" viewBox="0 0 100 100"><polygon points="50,6 96,90 4,90" fill="#1e8f3a"/><text x="50" y="80" text-anchor="middle" font-family="Barlow Condensed,sans-serif" font-weight="800" font-size="46" fill="#fff">A</text></symbol>
+<symbol id="c-b" viewBox="0 0 100 100"><rect x="8" y="8" width="84" height="84" rx="4" fill="#d32f2f"/><text x="50" y="68" text-anchor="middle" font-family="Barlow Condensed,sans-serif" font-weight="800" font-size="52" fill="#fff">B</text></symbol>
+<symbol id="c-c" viewBox="0 0 100 100"><circle cx="50" cy="50" r="44" fill="#1f5fbf"/><text x="50" y="68" text-anchor="middle" font-family="Barlow Condensed,sans-serif" font-weight="800" font-size="52" fill="#fff">C</text></symbol>
+<symbol id="c-d" viewBox="0 0 100 100"><polygon points="50,4 61,38 97,38 68,59 79,94 50,73 21,94 32,59 3,38 39,38" fill="#f2c200"/><text x="50" y="70" text-anchor="middle" font-family="Barlow Condensed,sans-serif" font-weight="800" font-size="36" fill="#171414">D</text></symbol>
+<symbol id="c-k" viewBox="0 0 100 100"><polygon points="28,6 72,6 96,50 72,94 28,94 4,50" fill="#2b2b2b"/><text x="50" y="68" text-anchor="middle" font-family="Barlow Condensed,sans-serif" font-weight="800" font-size="52" fill="#fff">K</text></symbol>
+<symbol id="ext" viewBox="0 0 80 200"><path d="M30 22h22l10-8 6 4-8 10" fill="none" stroke="#2b2b2b" stroke-width="5" stroke-linejoin="round"/><rect x="30" y="16" width="20" height="18" rx="3" fill="#2b2b2b"/><rect x="16" y="34" width="48" height="156" rx="20" fill="#c8102e"/><rect x="22" y="40" width="9" height="140" rx="4" fill="#fff" opacity=".28"/><rect x="24" y="86" width="32" height="44" rx="4" fill="#fff"/><text x="40" y="104" text-anchor="middle" font-family="Barlow Condensed,sans-serif" font-weight="800" font-size="13" fill="#171414">ABC</text><rect x="28" y="112" width="24" height="4" fill="#c8102e"/><rect x="28" y="120" width="18" height="4" fill="#bbb"/><path d="M52 30c20 6 22 40 10 70" fill="none" stroke="#2b2b2b" stroke-width="5" stroke-linecap="round"/></symbol>
+<symbol id="pull" viewBox="0 0 100 130"><rect x="6" y="6" width="88" height="118" rx="10" fill="#c8102e"/><text x="50" y="34" text-anchor="middle" font-family="Barlow Condensed,sans-serif" font-weight="800" font-size="20" fill="#fff">FIRE</text><rect x="26" y="46" width="48" height="30" rx="4" fill="#fff"/><text x="50" y="68" text-anchor="middle" font-family="Barlow Condensed,sans-serif" font-weight="800" font-size="17" fill="#c8102e">PULL</text><rect x="38" y="80" width="24" height="10" rx="3" fill="#2b2b2b"/><text x="50" y="112" text-anchor="middle" font-family="Barlow Condensed,sans-serif" font-weight="800" font-size="13" fill="#fff">ALARM</text></symbol>
+<symbol id="exit" viewBox="0 0 160 70"><rect x="3" y="3" width="154" height="64" rx="8" fill="#fff" stroke="#2b2b2b" stroke-width="4"/><text x="72" y="50" text-anchor="middle" font-family="Barlow Condensed,sans-serif" font-weight="800" font-size="40" fill="#c8102e">EXIT</text><path d="M120 35h22M134 25l10 10-10 10" fill="none" stroke="#c8102e" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</defs></svg>
+
+<!-- HERO -->
+<style>
+.hero{background:var(--red);color:#fff;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:14px;background:repeating-linear-gradient(-45deg,#ffd100 0 18px,#171414 18px 36px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center;padding-bottom:10px}
+.tagl{display:inline-block;background:#fff;color:#c8102e;font:800 15px "Barlow Condensed",sans-serif;padding:4px 10px;border-radius:4px;letter-spacing:.02em}
+.hero h1{font-size:clamp(40px,7vw,66px);margin:12px 0 8px}
+.hero .lede{font-size:18px;max-width:34em;opacity:.95}
+.stats{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}
+.stat{background:#fff;color:#c8102e;border-radius:10px;padding:8px 14px;font:800 26px/1.05 "Barlow Condensed",sans-serif}
+.stat small{display:block;font:600 12px Barlow,sans-serif;color:#4a4241}
+.cta{display:flex;flex-wrap:wrap;gap:10px}.hero .btn{color:#fff}.hero .btn.solid{color:#171414}
+@media(max-width:720px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero .pic{max-width:360px;margin:0 auto;width:100%}}
+</style>
+<header class="band hero"><div class="wrap">
+  <div>
+    <span class="tagl">FDNY CERTIFICATE OF FITNESS</span>
+    <h1>F-02 Fire Guard for Shelters: study guide</h1>
+    <p class="lede">Everything in FDNY's official F-02 study material, broken down by topic, with diagrams, flashcards and a timed practice exam.</p>
+    <div class="stats"><div class="stat">25<small>questions</small></div><div class="stat">38 min<small>time limit</small></div><div class="stat">70%<small>to pass</small></div><div class="stat">3 yrs<small>valid</small></div></div>
+    <div class="cta"><a class="btn solid" href="#quiz">Take the practice exam</a><a class="btn" href="#cards">Flashcards</a></div>
+  </div>
+  <div class="pic"><svg viewBox="0 0 360 300" width="100%" role="img" aria-label="Fire extinguisher, pull station and exit sign on a wall">
+    <rect x="0" y="250" width="360" height="50" fill="#000" opacity=".18"/>
+    <use href="#exit" x="150" y="12" width="190" height="84" filter="url(#sh)"/>
+    <use href="#pull" x="210" y="120" width="96" height="125" filter="url(#sh)"/>
+    <use href="#ext" x="40" y="40" width="110" height="250" filter="url(#sh)"/>
+  </svg></div>
+</div></header>
+
+<style>
+nav.tabs{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav.tabs .scroll{display:flex;gap:6px;overflow-x:auto;padding:10px max(5vw,16px);max-width:1180px;margin:0 auto;scrollbar-width:none}
+nav.tabs a{flex:none;font-weight:700;font-size:14px;color:var(--ink);text-decoration:none;padding:8px 12px;border-radius:8px;background:var(--card);min-height:38px;display:flex;align-items:center}
+nav.tabs a.hot{background:var(--rk);color:#fff}
+.head{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+.head i{flex:none;width:50px;height:50px;border-radius:10px;background:var(--rk);color:#fff;display:grid;place-items:center;font:800 26px "Barlow Condensed",sans-serif;font-style:normal}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}
+.box{background:var(--card);border-radius:14px;padding:18px}.alt .box{background:var(--bg)}
+.box ul,.box ol{margin:8px 0 0;padding-left:20px}.box li{margin:5px 0}
+.big{font:800 46px/1 "Barlow Condensed",sans-serif;color:var(--rk)}
+.tip{border-left:6px solid var(--yel);background:var(--card);padding:12px 16px;border-radius:0 10px 10px 0;margin:18px 0 0}.alt .tip{background:var(--bg)}
+</style>
+<nav class="tabs" aria-label="Sections"><div class="scroll">
+  <a href="#exam">The exam</a><a href="#duties">Duties</a><a href="#patrol">Patrols</a><a href="#oos">Out of service</a><a href="#emerg">Emergencies</a><a href="#alarms">Alarms</a><a href="#sprink">Sprinklers</a><a href="#ext">Extinguishers</a><a href="#li">Lithium-ion</a><a class="hot" href="#cards">Flashcards</a><a class="hot" href="#quiz">Practice exam</a>
+</div></nav>
+
+<!-- EXAM -->
+<section class="band" id="exam"><div class="wrap">
+  <div class="head"><i>1</i><h2>The certificate and the exam</h2></div>
+  <div class="grid">
+    <div class="box"><h3>Test day</h3><ul>
+      <li><b>25</b> multiple-choice questions on a touch-screen computer, with a <b>38-minute</b> limit</li>
+      <li>You need <b>70%</b> to pass</li>
+      <li>The test is given only at FDNY Headquarters, 9 MetroTech Center, Brooklyn. There's no alternative way to get the certificate.</li>
+      <li>No phones or notes. Staff can help with computer problems, but not with questions.</li></ul></div>
+    <div class="box"><h3>Applying and paying</h3><ul>
+      <li>Apply and pay online <b>before</b> you arrive. The application fee is <b>$25</b>.</li>
+      <li>Cards carry a 2% convenience fee. Checks and money orders are payable to the New York City Fire Department.</li>
+      <li>Bring 2 forms of ID (one government photo ID) and an employer recommendation letter</li>
+      <li>Every retest needs a new application and fee. No retests on the same day.</li></ul></div>
+    <div class="box"><h3>What F-02 covers</h3><ul>
+      <li>It's valid for <b>3 years</b>. Renewal costs $15, and online renewal is recommended.</li>
+      <li>F-02 holders <b>don't need an F-01</b>. They can do F-01 duties, but <b>only in shelters</b>.</li>
+      <li>It covers all fire guard duties inside the shelter, including hourly patrols and fire watch during out-of-service conditions.</li></ul></div>
+  </div>
+</div></section>
+
+<!-- DUTIES -->
+<section class="band alt" id="duties"><div class="wrap">
+  <div class="head"><i>2</i><h2>Your job as a shelter fire guard</h2></div>
+  <div class="grid">
+    <div class="box"><h3>Responsibilities</h3><ol>
+      <li>Know the shelter's fire alarm system and emergency preparedness plan</li>
+      <li>Patrol <b>all areas at least once an hour</b> and keep a record</li>
+      <li>Watch areas affected by any out-of-service system</li>
+      <li>Report any fire <b>immediately</b> to the FDNY and designated staff</li>
+      <li>Help evacuate occupants during drills and emergencies</li>
+      <li>Know where the extinguishers are and how to use them</li>
+      <li>Do other fire-safety duties your supervisor assigns</li></ol></div>
+    <div class="box"><h3>Who supervises you</h3><ul>
+      <li><b>F-80:</b> Coordinator of Fire Safety and Alarm Systems</li>
+      <li><b>F-89/T-89:</b> Fire and Life Safety Director</li>
+      <li>The <b>impairment coordinator</b>, chosen by the owner. If no one is chosen, the owner is the impairment coordinator.</li></ul>
+      <p class="tip" style="margin-top:12px">An F-80 is required when the Certificate of Occupancy allows <b>more than 15 people</b> and the shelter is occupied <b>more than 30 days</b>. That applies even if fewer people are actually there. Two-way voice systems need a Fire and Life Safety Director on site.</p></div>
+    <div class="box"><h3>Start-of-job checklist</h3><ul>
+      <li>A working, charged <b>cell phone</b>. Get one before patrolling if you don't have one.</li>
+      <li>Extinguishers in your area. If there are none, carry one.</li>
+      <li>Pull station locations. If there are none, agree with your supervisor on how to alert occupants.</li>
+      <li>Contact info for building staff</li>
+      <li>Which alarm, sprinkler and standpipe systems are out of service</li>
+      <li>Any hazardous materials</li>
+      <li>Residents who need help evacuating, have special needs, or face language barriers</li>
+      <li>You must get an <b>orientation</b> on the emergency plan from a supervisor</li></ul></div>
+  </div>
+</div></section>
+
+<!-- PATROL -->
+<style>
+.clockrow{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:24px;align-items:center}
+@media(max-width:640px){.clockrow{grid-template-columns:minmax(0,1fr)}.clockrow svg{max-width:200px;margin:0 auto;display:block}}
+.checks{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));margin-top:20px}
+.checks div{background:var(--card);border-radius:12px;padding:12px 14px;border-left:6px solid var(--rk)}
+.checks b{display:block;font-size:16.5px}.checks span{font-size:15px;color:var(--mute)}
+</style>
+<section class="band" id="patrol"><div class="wrap">
+  <div class="head"><i>3</i><h2>Patrols: every area, every hour</h2></div>
+  <div class="clockrow">
+    <svg viewBox="0 0 200 200" width="100%" role="img" aria-label="Clock showing one patrol per hour"><circle cx="100" cy="100" r="92" fill="var(--card)" stroke="#c8102e" stroke-width="10"/><g stroke="var(--ink)" stroke-width="4" stroke-linecap="round"><line x1="100" y1="22" x2="100" y2="36"/><line x1="178" y1="100" x2="164" y2="100"/><line x1="100" y1="178" x2="100" y2="164"/><line x1="22" y1="100" x2="36" y2="100"/></g><path d="M100 100V44" stroke="var(--ink)" stroke-width="7" stroke-linecap="round"/><path d="M100 100L136 120" stroke="var(--ink)" stroke-width="7" stroke-linecap="round"/><path d="M100 30 A70 70 0 1 1 99 30" fill="none" stroke="#ffd100" stroke-width="8" stroke-dasharray="4 10"/><circle cx="100" cy="100" r="8" fill="#c8102e"/><text x="100" y="150" text-anchor="middle" font-family="Barlow Condensed,sans-serif" font-weight="800" font-size="22" fill="#c8102e">1 HOUR</text></svg>
+    <div><p style="font-size:19px;margin-top:0">Patrol <b>every area at least once an hour</b>, even when <b>no</b> system is out of service. Patrols run whenever the shelter is occupied. Look for signs of fire and investigate any smoke.</p>
+    <p class="mute">Report violations to your supervisor right away. You may fix one yourself, but the impairment coordinator or Fire and Life Safety Director must confirm it's fixed.</p></div>
+  </div>
+  <div class="checks">
+    <div><b>Exits, stairs and halls</b><span>Must stay clear. Exit doors swing in the direction of travel.</span></div>
+    <div><b>Locks on exit doors</b><span>No locks, bolts or chains while occupied. Remove them now and report to the owner. Panic hardware is OK.</span></div>
+    <div><b>Fire doors</b><span>Must close and latch from fully open. Hold-opens must release when the alarm sounds. If a closer is broken, keep the door shut.</span></div>
+    <div><b>Propped doors</b><span>Propping a fire door open is illegal, even with an extinguisher or doorstop.</span></div>
+    <div><b>Exit signs and emergency lights</b><span>Must be lit. Report dead battery emergency lights right away.</span></div>
+    <div><b>Ignition sources</b><span>Check the whole building daily. Fix or remove them immediately.</span></div>
+    <div><b>No smoking</b><span>That includes vaping. Check bathrooms, hallways and stairwells.</span></div>
+    <div><b>Trash</b><span>Don't let it pile up. Move it promptly to an approved outdoor spot.</span></div>
+    <div><b>Extinguishers and pull stations</b><span>Must be clearly visible. Know how to use each one.</span></div>
+    <div><b>Sprinklers and standpipes</b><span>Look them over. Report defects to your supervisor, and serious ones to the FDNY.</span></div>
+    <div><b>Sleeping areas</b><span>Watch for tampered extinguishers, smoke and CO detectors, and painted sprinkler heads.</span></div>
+    <div><b>Suspicious behavior</b><span>Report it right away. Some shelter fires are set on purpose.</span></div>
+  </div>
+</div></section>
+
+<!-- OOS + RECORDS -->
+<section class="band alt" id="oos"><div class="wrap">
+  <div class="head"><i>4</i><h2>Out-of-service systems and records</h2></div>
+  <div class="grid">
+    <div class="box"><h3>When a system is out of service</h3><p>This applies to sprinkler, alarm or standpipe systems.</p><ul>
+      <li>An <b>F-02 holder must be consulted</b>. If none is available, <b>evacuate</b> the building.</li>
+      <li>The <b>impairment coordinator</b> decides whether to evacuate or continue the fire watch.</li>
+      <li><b>No extra guards</b> are needed. The guard already assigned keeps patrolling that area and pays extra attention.</li>
+      <li>Guards must be told if the problem blocks an exit route.</li>
+      <li>The rules are in Chapter 9 of the 2022 Fire Code, and the FDNY may add requirements on site.</li></ul></div>
+    <div class="box"><h3>How many guards?</h3><div class="big">1 : 250</div><p>FDNY recommends one certified fire guard for every 250 occupants. There must be enough guards that every affected area is patrolled hourly.</p></div>
+    <div class="box"><h3>The patrol log</h3><div class="big">3 years</div><p>Keep it on site (or at an approved location) and show it to FDNY inspectors on request. Each entry records:</p><ol type="a">
+      <li>The number of patrols or fire watch inspections</li><li>Defects found</li><li>Violations noticed</li><li>The date, your name, your COF number and your signature</li></ol>
+      <p class="mute">Patrols can be tracked with a watchman's clock, key stations or RFID scanning.</p></div>
+  </div>
+  <h3 style="margin:28px 0 12px">What usually starts shelter fires</h3>
+  <div class="checks" style="margin-top:0">
+    <div><b>Overloaded extension cords, outlets and power strips</b></div>
+    <div><b>Microwaves</b><span>Unattended or not allowed</span></div>
+    <div><b>Portable heaters and hot plates</b></div>
+    <div><b>Unattended candles and halogen lamps</b></div>
+    <div><b>Cigarettes</b><span>Left unattended, or smoked where it's banned</span></div>
+    <div><b>Ovens and stoves</b><span>Left unattended or used wrong</span></div>
+  </div>
+  <p class="tip">Common violations: missing records, items blocking corridors and sprinkler heads, propped or tied-open fire doors, open flames and heaters, and broken emergency lights.</p>
+</div></section>
+
+<!-- EMERGENCIES -->
+<style>
+.steps3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:16px}
+.steps3 div{background:var(--rk);color:#fff;border-radius:14px;padding:16px}
+.steps3 b{font:800 40px/1 "Barlow Condensed",sans-serif;display:block;color:#ffd100}
+@media(max-width:700px){.steps3{grid-template-columns:minmax(0,1fr)}}
+table{border-collapse:collapse;width:100%;font-size:16px}td{padding:8px 4px;border-bottom:1px solid var(--line)}td:last-child{text-align:right;white-space:nowrap;font-weight:700}
+</style>
+<section class="band" id="emerg"><div class="wrap">
+  <div class="head"><i>5</i><h2>When you find a fire</h2></div>
+  <div class="steps3">
+    <div><b>1</b>Pull the nearest fire alarm pull station, if there is one</div>
+    <div><b>2</b>Call 911 (FDNY) and tell your supervisor, who will give directions such as the safest route out</div>
+    <div><b>3</b>Evacuate the <b>fire floor and the floor above</b> first</div>
+  </div>
+  <div class="grid">
+    <div class="box"><h3>Evacuating</h3><ul><li>Stay calm and speak clearly</li><li>Move people to the exits in an orderly way</li><li><b>Never let anyone use the elevators</b></li><li>Point out the stairwells and other exits</li><li>No one may delay reporting a fire or emergency</li></ul></div>
+    <div class="box"><h3>Non-emergency FDNY numbers</h3><p class="mute" style="margin-top:0">Always call <b style="color:var(--ink)">911</b> for a fire.</p><table>
+      <tr><td>Bronx</td><td>(718) 430-0200</td></tr><tr><td>Brooklyn</td><td>(718) 965-8300</td></tr><tr><td>Manhattan</td><td>(212) 570-4300</td></tr><tr><td>Queens</td><td>(718) 476-6200</td></tr><tr><td>Staten Island</td><td>(718) 494-4296</td></tr></table></div>
+    <div class="box"><h3>Other emergencies</h3><ul>
+      <li><b>Medical:</b> call 911 and give the location (address, cross street, floor, room), your name and callback number, how many are hurt, and any hazards. Follow the operator exactly. Don't move the injured unless the spot is unsafe.</li>
+      <li><b>Bomb threat or suspicious package:</b> call 911. Don't touch, move or open it.</li>
+      <li><b>Major chemical spill:</b> call 911 first, then your supervisor.</li></ul></div>
+  </div>
+</div></section>
+
+<!-- ALARMS -->
+<style>.pullfig{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:24px;align-items:center;margin-bottom:18px}@media(max-width:680px){.pullfig{grid-template-columns:minmax(0,1fr)}}</style>
+<section class="band alt" id="alarms"><div class="wrap">
+  <div class="head"><i>6</i><h2>Fire alarm systems</h2></div>
+  <div class="pullfig">
+    <svg viewBox="0 0 300 220" width="100%" role="img" aria-label="Pull station about 4 feet high, within 5 feet of the exit door"><rect width="300" height="220" fill="var(--bg)" rx="12"/><rect x="0" y="196" width="300" height="24" fill="#8a7f7c"/><rect x="200" y="40" width="70" height="156" fill="#6d6562"/><use href="#exit" x="200" y="12" width="70" height="30"/><use href="#pull" x="120" y="92" width="40" height="52"/><path d="M60 196V118" stroke="#c8102e" stroke-width="3"/><path d="M52 118h16M52 196h16" stroke="#c8102e" stroke-width="3"/><text x="40" y="160" text-anchor="end" font-family="Barlow Condensed,sans-serif" font-weight="800" font-size="20" fill="#c8102e" transform="rotate(-90 40 160)">≈ 4 FT</text><path d="M160 178H200" stroke="#ffd100" stroke-width="4"/><text x="180" y="172" text-anchor="middle" font-family="Barlow Condensed,sans-serif" font-weight="800" font-size="16" fill="var(--ink)">≤ 5 FT</text></svg>
+    <div><h3>Manual pull stations</h3><ul style="padding-left:20px">
+      <li>Stations installed after <b>April 1, 1984</b> have the handle about <b>4 ft</b> high and sit within <b>5 ft of an exit</b>. Never block one.</li>
+      <li><b>Single action:</b> one step (pull). <b>Double action:</b> two steps (lift the cover or break the glass, then pull).</li>
+      <li>Keep a spare glass plate on site for every break-glass station</li>
+      <li>Stations are reset at the main Fire Alarm Control Panel, and only when the <b>FDNY says to</b></li>
+      <li>On pre-2008 stations, a <b>white stripe</b> means the station signals the central station</li></ul></div>
+  </div>
+  <div class="grid">
+    <div class="box"><h3>Smoke detectors</h3><ul><li>Detect particles of combustion</li><li>Cleaned <b>every 6 months</b>, only by an S-97 or S-98 holder</li><li><b>Elevator lobby</b> detectors recall the elevators</li><li><b>Duct</b> detectors shut down the HVAC fan</li><li><b>Beam</b> detectors cover large areas</li></ul></div>
+    <div class="box"><h3>Heat detectors</h3><ul><li><b>Rate-of-rise:</b> goes off when the temperature climbs <b>12–15°F per minute</b> and doesn't need replacing</li><li><b>Fixed-temperature:</b> melts at a set temperature and usually must be replaced</li><li>Only authorized technicians test them. Guards report broken ones.</li></ul></div>
+    <div class="box"><h3>CO and communication</h3><ul><li>Standalone CO alarms are required in most shelters. If a CO alarm <b>won't reset</b>, assume CO is present.</li><li><b>One-way voice:</b> a PA system, which most shelters use. It needs an F-53 holder.</li><li><b>Two-way voice:</b> warden phones near exit stairs</li><li>Guards may <b>never</b> install or modify alarm parts. Report any problem to the impairment coordinator.</li></ul></div>
+  </div>
+</div></section>
+
+<!-- SPRINKLERS -->
+<section class="band" id="sprink"><div class="wrap">
+  <div class="head"><i>7</i><h2>Sprinklers and standpipes</h2></div>
+  <div class="grid">
+    <div class="box"><h3>Sprinklers</h3><ul><li>They're required by law in homeless shelters. Activation alerts the central station and sounds the alarm.</li><li>Heads must <b>never be painted, dusted or covered</b>. Replace a painted head right away.</li><li>Annual and 5-year tests are done by an <b>S-12</b> holder (a master fire suppression piping contractor or master plumber)</li></ul></div>
+    <div class="box"><h3>Standpipes</h3><div class="big">75 ft+</div><ul><li>Required in buildings <b>over 75 feet</b> tall. The riser runs to the roof.</li><li>Vertical risers, usually in stairwells, feed water to firefighters on every floor</li><li>FDNY connections must be ready for immediate use</li><li>Annual and 5-year tests are done by an <b>S-13</b> holder</li></ul></div>
+    <div class="box"><h3>Tents</h3><p>Tent shelters heated by LPG or diesel need an <b>FDNY Letter of No Objection</b>. All the same rules apply: extinguishers, exit signs and no smoking.</p></div>
+  </div>
+</div></section>
+
+<!-- EXTINGUISHERS -->
+<style>
+.classes{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.classes div{background:var(--bg);border-radius:14px;padding:14px 10px;text-align:center}
+.classes svg{width:64px;height:64px}.classes b{display:block;margin-top:6px}.classes span{font-size:14px;color:var(--mute);line-height:1.3;display:block}
+@media(max-width:760px){.classes{grid-template-columns:repeat(2,minmax(0,1fr))}.classes div:last-child{grid-column:1/-1}}
+.pass{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:18px 0}
+.pass div{background:var(--bg);border-radius:14px;padding:14px;border-top:8px solid #ffd100}
+.pass b{font:800 44px/1 "Barlow Condensed",sans-serif;color:var(--rk);display:block}
+@media(max-width:640px){.pass{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.mount{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:24px;align-items:center;margin-top:18px}@media(max-width:700px){.mount{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band alt" id="ext"><div class="wrap">
+  <div class="head"><i>8</i><h2>Portable fire extinguishers</h2></div>
+  <div class="classes">
+    <div><svg><use href="#c-a"/></svg><b>Class A</b><span>Ordinary combustibles: wood, paper, cloth, some plastics. Green triangle.</span></div>
+    <div><svg><use href="#c-b"/></svg><b>Class B</b><span>Flammable liquids and gases: oil, gasoline. Red square.</span></div>
+    <div><svg><use href="#c-c"/></svg><b>Class C</b><span>Live electrical equipment. Blue circle. Never sold as C-only; always paired with A or B.</span></div>
+    <div><svg><use href="#c-d"/></svg><b>Class D</b><span>Combustible metals: magnesium, titanium, sodium. Yellow star.</span></div>
+    <div><svg><use href="#c-k"/></svg><b>Class K</b><span>Commercial cooking oils and fats. Forms a foam seal (saponification). Cut the power first.</span></div>
+  </div>
+  <div class="pass">
+    <div><b>P</b>Pull the pin</div><div><b>A</b>Aim at the base of the fire</div><div><b>S</b>Squeeze the lever</div><div><b>S</b>Sweep side to side</div>
+  </div>
+  <div class="mount">
+    <svg viewBox="0 0 340 240" width="100%" role="img" aria-label="Mounting heights: top no higher than 5 feet if 40 pounds or less, 3.5 feet if heavier, bottom at least 4 inches off the floor"><rect width="340" height="240" rx="12" fill="var(--bg)"/><rect y="214" width="340" height="26" fill="#8a7f7c"/><use href="#ext" x="70" y="60" width="48" height="150"/><use href="#ext" x="210" y="114" width="40" height="96"/><path d="M40 214V66" stroke="#c8102e" stroke-width="3"/><path d="M32 66h16" stroke="#c8102e" stroke-width="3"/><text x="26" y="150" text-anchor="middle" font-family="Barlow Condensed,sans-serif" font-weight="800" font-size="17" fill="#c8102e" transform="rotate(-90 26 150)">TOP ≤ 5 FT</text><path d="M290 214V118" stroke="#c8102e" stroke-width="3"/><path d="M282 118h16" stroke="#c8102e" stroke-width="3"/><text x="314" y="166" text-anchor="middle" font-family="Barlow Condensed,sans-serif" font-weight="800" font-size="17" fill="#c8102e" transform="rotate(-90 314 166)">TOP ≤ 3.5 FT</text><text x="94" y="40" text-anchor="middle" font-family="Barlow,sans-serif" font-weight="700" font-size="14" fill="var(--ink)">40 lb or less</text><text x="230" y="98" text-anchor="middle" font-family="Barlow,sans-serif" font-weight="700" font-size="14" fill="var(--ink)">over 40 lb</text><path d="M140 214v-6" stroke="#ffd100" stroke-width="4"/><text x="150" y="206" font-family="Barlow,sans-serif" font-weight="700" font-size="13" fill="var(--ink)">bottom ≥ 4 in</text></svg>
+    <div><h3>Mounting and placement</h3><ul style="padding-left:20px"><li>40 lb or less: top no higher than <b>5 ft</b>. Over 40 lb: top no higher than <b>3.5 ft</b>.</li><li>The bottom must be at least <b>4 inches</b> off the floor. Never set one on the floor.</li><li>Place them in plain sight along normal paths of travel</li><li>Recharge or replace one after <b>any</b> use</li><li>Fight only small fires, with a clear exit behind you. Call 911 for <b>any</b> fire.</li></ul></div>
+  </div>
+  <div class="grid" style="margin-top:18px">
+    <div class="box"><h3>Types in shelters</h3><ul><li><b>ABC dry chemical:</b> the most common. Red, 5–20 lb.</li><li><b>APW (air-pressurized water):</b> silver, about 3 ft tall and about 25 lb. Class A fires only.</li><li><b>BC:</b> red, 5–100+ lb, sodium or potassium bicarbonate. <b>Not</b> for ordinary combustibles.</li></ul></div>
+    <div class="box"><h3>Inspections and tags</h3><ul><li><b>Monthly quick check:</b> fully charged, in its place, not used or tampered with, and no damage. Write the date and initials on the back of the tag.</li><li><b>Annual:</b> done by a <b>W-96</b> holder from an FDNY-approved company, who issues a new tag</li><li>Tags have a silver <b>hologram</b> (about 3 × ¼ in) that changes color when tilted, plus a <b>QR code</b>. Report fakes to Tags.Decal@fdny.nyc.gov.</li></ul></div>
+  </div>
+</div></section>
+
+<!-- LITHIUM -->
+<section class="band" id="li"><div class="wrap">
+  <div class="head"><i>9</i><h2>Lithium-ion batteries</h2></div>
+  <div class="grid">
+    <div class="box" style="border-top:8px solid var(--rk)"><h3>Stop and call 911 if a battery shows:</h3><ul><li>Fire or smoke</li><li>Overheating</li><li>A change in color or shape</li><li>Odd noises, leaking or a strange smell</li></ul><p><b>Extinguishers don't work</b> on these fires, and water may not stop them. Batteries can reignite hours or days later. Get out, <b>close the door</b>, and call 911 from a safe place.</p></div>
+    <div class="box"><h3>Never</h3><ul><li>Use aftermarket or damaged batteries and chargers</li><li>Plug into a power strip or overload an outlet</li><li>Charge overnight, or on a bed, under a pillow or near a couch</li><li>Leave e-bikes or scooters charging unattended</li><li>Block a room's exit with a bike or scooter</li><li>Throw batteries in the trash or recycling (it's illegal)</li></ul></div>
+    <div class="box"><h3>Charging rules</h3><div class="big">5+</div><p>Charging <b>more than 5</b> e-bikes or scooters (or their batteries) requires a dedicated, ventilated room with a self-closing door.</p><ul><li>Up to 20 kWh total: keep <b>2 ft</b> between charging batteries</li><li>Up to 50 kWh total: keep <b>3 ft</b> between them</li><li>Plug straight into a wall outlet, and use NRTL-certified devices</li></ul></div>
+  </div>
+</div></section>
+
+<!-- FLASHCARDS -->
+<style>
+.deckbar{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.chip{min-height:40px;padding:0 14px;border-radius:20px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font:700 14.5px Barlow,system-ui,sans-serif;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--rk);border-color:var(--rk);color:#fff}
+.stage{perspective:1400px;max-width:620px;margin:0 auto}
+.fc{position:relative;width:100%;min-height:320px;transform-style:preserve-3d;transition:transform .5s;cursor:pointer;border:0;padding:0;background:none;color:inherit;font:inherit;display:block}
+.fc.flip{transform:rotateY(180deg)}
+.face2{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:18px;padding:24px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:12px}
+.front{background:var(--card);border:3px solid var(--line)}
+.back{background:var(--rk);color:#fff;transform:rotateY(180deg);box-shadow:inset 0 -12px 0 #ffd100}
+.front .q{font-size:clamp(19px,3.4vw,24px);font-weight:700;line-height:1.3}
+.back .a{font:800 clamp(26px,5vw,36px)/1.1 "Barlow Condensed",sans-serif}.back .w{font-size:15.5px;opacity:.95;max-width:34em}
+.hint{font-size:13px;color:var(--mute)}
+.ctrl{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:16px}
+.meter{height:10px;border-radius:5px;background:var(--line);overflow:hidden;max-width:620px;margin:10px auto 0}.meter i{display:block;height:100%;background:var(--ok);transition:width .3s}
+</style>
+<section class="band alt" id="cards"><div class="wrap">
+  <div class="head"><i>A</i><h2>Flashcards</h2></div>
+  <p class="mute">Tap a card to flip it. Cards marked "Got it" drop out of the stack until you reset.</p>
+  <div class="deckbar" id="topics" role="group" aria-label="Topic filter"></div>
+  <div class="stage"><button class="fc" id="fc" aria-label="Flashcard, tap to flip"><div class="face2 front" id="fcF"></div><div class="face2 back" id="fcB"></div></button></div>
+  <div class="ctrl"><button class="btn" id="prev">Back</button><button class="btn" id="again" style="color:var(--bad)">Again</button><button class="btn solid" id="got">Got it</button><button class="btn" id="shuf">Shuffle</button></div>
+  <div class="meter"><i id="fm" style="width:0"></i></div>
+  <p class="hint" id="fcount" style="text-align:center"></p>
+  <p style="text-align:center"><button class="chip" id="reset">Reset progress</button></p>
+</div></section>
+
+<!-- QUIZ -->
+<style>
+#quiz{background:var(--red);color:#fff}
+.qbox{max-width:720px;margin:0 auto;background:var(--bg);color:var(--ink);border-radius:18px;padding:clamp(18px,3vw,30px)}
+.qtop{display:flex;justify-content:space-between;gap:10px;font-size:14px;color:var(--mute);font-weight:700}
+.qq{font-size:clamp(20px,3.4vw,24px);font-weight:700;line-height:1.3;margin:12px 0 16px}
+.opt{display:block;width:100%;text-align:left;min-height:52px;margin:8px 0;padding:12px 16px;border-radius:12px;border:2px solid var(--line);background:var(--card);color:var(--ink);font:600 16.5px/1.35 Barlow,system-ui,sans-serif;cursor:pointer}
+.opt.right{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 16%,var(--bg))}
+.opt.wrong{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 14%,var(--bg))}
+.why{margin-top:12px;padding:12px 14px;border-radius:10px;background:var(--card);font-size:15.5px}
+.modes{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}
+.score{font:800 clamp(60px,13vw,100px)/1 "Barlow Condensed",sans-serif}
+.passbar{position:relative;height:16px;border-radius:8px;background:var(--line);margin:14px 0 6px}
+.passbar i{display:block;height:100%;border-radius:8px}.passbar b{position:absolute;left:70%;top:-6px;bottom:-6px;width:3px;background:var(--ink)}
+.miss li{margin:8px 0}
+</style>
+<section class="band" id="quiz"><div class="wrap">
+  <div class="head"><i style="background:#fff;color:#c8102e">B</i><h2>Practice exam</h2></div>
+  <div class="qbox" id="qbox">
+    <p style="margin-top:0"><b>Real exam mode</b> works like test day: 25 questions, a 38-minute timer, and you need 70% to pass. Practice mode shows the answer after every question.</p>
+    <div class="modes">
+      <button class="btn solid" data-n="25" data-t="1">Real exam: 25, timed</button>
+      <button class="btn" data-n="25">Practice 25</button>
+      <button class="btn" data-n="0">All questions</button>
+    </div>
+  </div>
+  <p style="max-width:720px;margin:18px auto 0;font-size:14px;opacity:.9">These practice questions were written from FDNY's F-02 study material (revised March 2024). They are not official exam questions. FDNY says the Fire Code changes often, so read the latest booklet at nyc.gov/fdny before your test.</p>
+</div></section>
+
+<script>
+{
+const B=[
+{t:"Exam",q:"How many questions are on the F-02 exam?",o:["20","25","50","100"],a:1,w:"25 multiple-choice questions on a touch-screen computer."},
+{t:"Exam",q:"How long do you have to finish the F-02 exam?",o:["25 minutes","30 minutes","38 minutes","60 minutes"],a:2,w:"38 minutes."},
+{t:"Exam",q:"What score do you need to pass?",o:["60%","70%","80%","90%"],a:1,w:"70%."},
+{t:"Exam",q:"How long is the F-02 Certificate of Fitness valid?",o:["1 year","2 years","3 years","5 years"],a:2,w:"3 years."},
+{t:"Exam",q:"An F-02 holder may perform F-01 (fire guard for impairment) duties…",o:["Anywhere in NYC","Only in shelters","Only on construction sites","Never"],a:1,w:"F-02 holders don't need an F-01. They may do F-01 duties, but only in shelters."},
+{t:"Exam",q:"If you fail, can you retest the same day?",o:["Yes, for free","Yes, with a new fee","No, retests on the same day aren't allowed","Only once"],a:2,w:"Each test needs its own application and payment, and same-day retests aren't allowed."},
+{t:"Duties",q:"How often must a fire guard patrol all areas of the shelter?",o:["Every 15 minutes","At least once an hour","Every 2 hours","Once a shift"],a:1,w:"At least once every hour, even when no system is out of service."},
+{t:"Duties",q:"Which of these is NOT one of a fire guard's supervisors?",o:["F-80 Coordinator of Fire Safety and Alarm Systems","F-89/T-89 Fire and Life Safety Director","The impairment coordinator","A building resident"],a:3,w:"Supervisors are the F-80 holder, the F-89/T-89 holder, or the impairment coordinator."},
+{t:"Duties",q:"If the owner hasn't designated an impairment coordinator, who is it?",o:["The fire guard","The owner","The FDNY","The oldest resident"],a:1,w:"Without a designee, the owner is the impairment coordinator."},
+{t:"Duties",q:"An F-80 holder is required when the Certificate of Occupancy allows more than ___ people and the shelter is occupied more than ___ days.",o:["10 / 14","15 / 30","25 / 60","50 / 90"],a:1,w:"More than 15 people and more than 30 days, even if fewer people are actually present."},
+{t:"Duties",q:"A new fire guard doesn't have a working cell phone. They should…",o:["Patrol anyway","Get one before starting patrols","Borrow a resident's","Use the building intercom only"],a:1,w:"You need a working phone before patrols, to call supervisors, staff and 911."},
+{t:"Duties",q:"If there are no extinguishers in your patrol area, you should…",o:["Skip that area","Carry an extinguisher","Call 911","Use a bucket of water"],a:1,w:"If none are in your area, carry one."},
+{t:"Patrols",q:"While a shelter is occupied, exit doors may have…",o:["Chains at night","Slide bolts","Panic hardware","Padlocks for security"],a:2,w:"No locks, bolts or chains while occupied. Panic hardware is permitted."},
+{t:"Patrols",q:"You find a fire door propped open with an extinguisher. This is…",o:["OK, since an extinguisher is nearby","Illegal; close the door","OK during the day","OK if the alarm works"],a:1,w:"Propping fire doors open is illegal, even with an extinguisher or doorstop."},
+{t:"Patrols",q:"A fire door's closer is broken and waiting for repair. The door must be…",o:["Propped open","Kept closed","Removed","Tied open"],a:1,w:"If a hold-open device or closer is out for repair, the door stays closed."},
+{t:"Patrols",q:"Hold-open devices on fire doors must…",o:["Stay locked","Release when the alarm activates","Be removed at night","Be painted red"],a:1,w:"They must release so the doors close when the alarm goes off."},
+{t:"Patrols",q:"How often should the whole building be checked for ignition sources?",o:["Daily","Weekly","Monthly","Yearly"],a:0,w:"Check daily, and correct or remove any you find right away."},
+{t:"Patrols",q:"Does the no-smoking rule include vaping?",o:["Yes","No","Only in kitchens","Only at night"],a:0,w:"Yes. Pay special attention to bathrooms, hallways and stairwells."},
+{t:"Patrols",q:"You fix a fire safety violation yourself. Who must confirm it's corrected?",o:["Another resident","The impairment coordinator or Fire and Life Safety Director","Nobody","The police"],a:1,w:"Guards may correct violations, but the impairment coordinator or FLSD must confirm."},
+{t:"Patrols",q:"Garbage piling up in a hallway should be…",o:["Covered with a tarp","Removed promptly to an approved outdoor location","Left for the weekly pickup","Moved into a stairwell"],a:1,w:"Remove it promptly to an approved outdoor spot and report accumulations to the owner."},
+{t:"Out of service",q:"A required sprinkler system goes out of service and no F-02 holder is available. What happens?",o:["Nothing changes","The building must be evacuated","Residents patrol","Wait until morning"],a:1,w:"An F-02 must be consulted. If none is available, evacuate."},
+{t:"Out of service",q:"Who decides whether to evacuate or continue the fire watch when a system is out of service?",o:["The fire guard","The impairment coordinator","Residents","The 911 operator"],a:1,w:"The impairment coordinator."},
+{t:"Out of service",q:"When a system goes out of service, how many extra guards are required?",o:["None; the assigned guard keeps patrolling with extra attention","One per floor","Two per floor","One per room"],a:0,w:"No extra guards. The guard assigned to the area keeps patrolling it and watches extra closely."},
+{t:"Out of service",q:"FDNY's recommended ratio of certified fire guards to occupants is…",o:["1 per 50","1 per 100","1 per 250","1 per 500"],a:2,w:"One fire guard for every 250 occupants."},
+{t:"Out of service",q:"Which chapter of the 2022 Fire Code covers out-of-service systems?",o:["Chapter 3","Chapter 5","Chapter 9","Chapter 12"],a:2,w:"Chapter 9."},
+{t:"Records",q:"How long must fire watch patrol records be kept?",o:["30 days","1 year","3 years","5 years"],a:2,w:"At least 3 years, on site or at an approved location."},
+{t:"Records",q:"Which of these is NOT required in the patrol log?",o:["Number of patrols","Defects and violations found","Date, name, COF number and signature","The weather"],a:3,w:"The log records patrols, defects, violations, and the date, name, COF number and signature."},
+{t:"Records",q:"Which can be used to supervise patrols?",o:["Watchman's clock, key stations or RFID","Security cameras only","Resident sign-in","Text messages"],a:0,w:"A watchman's clock, key stations or RFID scanning."},
+{t:"Emergencies",q:"You discover a fire. What's the first step?",o:["Fight it with water","Activate the pull station, if available","Go find the owner","Take photos"],a:1,w:"Pull the alarm, notify the FDNY (911) and your supervisor, then evacuate."},
+{t:"Emergencies",q:"Which floors are evacuated first?",o:["The top floor","The lobby","The fire floor and the floor above","The basement"],a:2,w:"The fire floor and the floor above."},
+{t:"Emergencies",q:"During a fire evacuation, occupants should…",o:["Use the elevators","Use the stairs, never the elevators","Stay in their rooms","Go to the roof"],a:1,w:"Never let occupants use elevators."},
+{t:"Emergencies",q:"What's the most direct way for a fire guard to notify the FDNY?",o:["A cell phone (call 911)","Email","Text a supervisor","A runner"],a:0,w:"A charged cell phone. Always call 911 for a fire."},
+{t:"Emergencies",q:"For a medical emergency, the fire guard should…",o:["Give first aid","Call 911 and follow the operator's instructions exactly","Move the person outside","Drive them to a hospital"],a:1,w:"Guards need no medical training. Call 911 and do exactly what the operator says."},
+{t:"Emergencies",q:"You find a suspicious package. You should…",o:["Open it carefully","Move it outside","Not touch it, and call 911","Throw it away"],a:2,w:"Don't touch, move or open it. Call 911."},
+{t:"Emergencies",q:"The non-emergency FDNY number for Brooklyn is…",o:["(718) 430-0200","(718) 965-8300","(212) 570-4300","(718) 476-6200"],a:1,w:"Brooklyn (718) 965-8300. Bronx is 430-0200, Manhattan 570-4300, Queens 476-6200, Staten Island 494-4296."},
+{t:"Alarms",q:"How often must smoke detectors be cleaned and maintained?",o:["Monthly","Every 3 months","Every 6 months","Every 2 years"],a:2,w:"Every six months, by an S-97 or S-98 holder only."},
+{t:"Alarms",q:"A rate-of-rise heat detector activates when the temperature rises…",o:["1–2°F per minute","5–8°F per minute","12–15°F per minute","50°F per minute"],a:2,w:"12–15°F per minute. It doesn't need to be replaced afterward."},
+{t:"Alarms",q:"Which heat detector usually must be replaced after it activates?",o:["Rate-of-rise","Fixed-temperature","Beam","Duct"],a:1,w:"Fixed-temperature detectors melt at a preset temperature."},
+{t:"Alarms",q:"What does a duct smoke detector do when activated?",o:["Recalls elevators","Shuts down the HVAC fan","Opens doors","Turns on sprinklers"],a:1,w:"It samples HVAC air and shuts the fan down."},
+{t:"Alarms",q:"Elevator lobby smoke detectors…",o:["Recall elevators to the designated floor","Unlock exits","Call the police","Turn on the lights"],a:0,w:"They recall the elevators."},
+{t:"Alarms",q:"Pull stations installed after April 1, 1984 must be about ___ above the floor and within ___ of an exit.",o:["3 ft / 10 ft","4 ft / 5 ft","5 ft / 4 ft","6 ft / 20 ft"],a:1,w:"About 4 feet high and within 5 feet of an exit."},
+{t:"Alarms",q:"A double-action pull station needs…",o:["One step","Two steps: lift the cover or break the glass, then pull","A key","Two people"],a:1,w:"Single action is one step. Double action is two."},
+{t:"Alarms",q:"Building staff may reset a pull station…",o:["Any time","Only when the FDNY instructs them","Never","After 10 minutes"],a:1,w:"It's reset at the main panel, only when a Fire Department representative says to."},
+{t:"Alarms",q:"A CO alarm won't reset. You should…",o:["Unplug it","Assume CO is present and take life-safety precautions","Ignore it","Replace the battery and leave"],a:1,w:"Assume CO is present."},
+{t:"Alarms",q:"A fire guard finds a broken alarm component. They should…",o:["Repair it","Report it to the impairment coordinator","Remove it","Replace it with a spare"],a:1,w:"Guards may not install or modify any component. Report it."},
+{t:"Alarms",q:"Two-way voice communication uses…",o:["A PA system","Warden phones near exit stairways","Cell phones","Bullhorns"],a:1,w:"Warden phones, usually near exit stairs. One-way systems use a PA."},
+{t:"Sprinklers",q:"You notice a sprinkler head has been painted over. It must be…",o:["Cleaned with solvent","Replaced immediately","Left alone","Covered"],a:1,w:"Heads must never be painted, dusted or covered. Replace painted ones immediately."},
+{t:"Sprinklers",q:"Standpipe systems are required in buildings taller than…",o:["40 ft","60 ft","75 ft","100 ft"],a:2,w:"Over 75 feet, with the riser extending to the roof."},
+{t:"Sprinklers",q:"Annual and 5-year sprinkler tests are done by a holder of which COF?",o:["S-12","S-13","W-96","F-01"],a:0,w:"S-12 (standpipes are S-13)."},
+{t:"Extinguishers",q:"The top of an extinguisher weighing 40 lb or less must be no higher than…",o:["3 ft","3.5 ft","5 ft","6 ft"],a:2,w:"5 ft. Over 40 lb, the limit is 3.5 ft."},
+{t:"Extinguishers",q:"The bottom of an extinguisher must be at least ___ above the floor.",o:["1 inch","4 inches","1 foot","2 feet"],a:1,w:"4 inches. Never on the floor."},
+{t:"Extinguishers",q:"What does P.A.S.S. stand for?",o:["Push, Aim, Spray, Stop","Pull, Aim, Squeeze, Sweep","Pull, Alert, Spray, Shout","Point, Activate, Squeeze, Spin"],a:1,w:"Pull the pin, Aim at the base, Squeeze the lever, Sweep side to side."},
+{t:"Extinguishers",q:"Where do you aim an extinguisher?",o:["At the flames","At the base of the fire","At the ceiling","At the smoke"],a:1,w:"At the base of the fire."},
+{t:"Extinguishers",q:"Class A fires involve…",o:["Flammable liquids","Wood, paper and cloth","Electrical equipment","Metals"],a:1,w:"Ordinary combustibles. The symbol is a green triangle."},
+{t:"Extinguishers",q:"Class B fires involve…",o:["Flammable liquids and gases","Wood","Metals","Cooking oil in commercial kitchens"],a:0,w:"Flammable liquids and gases. The symbol is a red square."},
+{t:"Extinguishers",q:"The Class C symbol is a…",o:["Green triangle","Red square","Blue circle","Yellow star"],a:2,w:"A blue circle, for live electrical equipment."},
+{t:"Extinguishers",q:"Class D extinguishers are for…",o:["Combustible metals","Grease","Paper","Gasoline"],a:0,w:"Magnesium, titanium and sodium. The symbol is a yellow star."},
+{t:"Extinguishers",q:"Class K extinguishers are for…",o:["Commercial cooking oils and fats","Electrical fires","Wood","Metals"],a:0,w:"They work by saponification, which forms a foam seal."},
+{t:"Extinguishers",q:"Which extinguisher is most common in shelters?",o:["ABC dry chemical","Class D","Class K","CO₂ only"],a:0,w:"ABC dry chemical: red, 5–20 lb."},
+{t:"Extinguishers",q:"An APW (air-pressurized water) extinguisher can be used on…",o:["Class A fires only","Electrical fires","Grease fires","All fires"],a:0,w:"Only ordinary combustibles. It's silver, about 3 ft tall and about 25 lb."},
+{t:"Extinguishers",q:"Who performs the annual extinguisher inspection?",o:["Any fire guard","A W-96 holder from an FDNY-approved company","The resident manager","The FDNY"],a:1,w:"A W-96 COF holder, who also issues a new tag."},
+{t:"Extinguishers",q:"Which is NOT part of the monthly quick check?",o:["Fully charged","In its designated place","Not discharged or tampered with","Repainted"],a:3,w:"The check covers: charged, in place, not used or tampered with, and not damaged."},
+{t:"Extinguishers",q:"How can you verify an FDNY extinguisher tag?",o:["The color only","A silver hologram that changes color, plus a QR code","The weight","The date only"],a:1,w:"Check the hologram (about 3 × ¼ in) and the QR code."},
+{t:"Lithium-ion",q:"Do fire extinguishers work on lithium-ion battery fires?",o:["Yes, any ABC","Yes, Class K","No","Only water ones"],a:2,w:"Extinguishers don't work, and water may not either. Leave, close the door and call 911."},
+{t:"Lithium-ion",q:"Charging more than ___ e-bikes or scooters requires a dedicated ventilated room with a self-closing door.",o:["2","3","5","10"],a:2,w:"More than 5."},
+{t:"Lithium-ion",q:"With up to 20 kWh of batteries charging, keep at least ___ between them.",o:["1 ft","2 ft","3 ft","5 ft"],a:1,w:"2 ft (3 ft for up to 50 kWh)."},
+{t:"Lithium-ion",q:"E-bike batteries should be charged…",o:["Overnight on a bed","Plugged into a power strip","Plugged directly into a wall outlet, while attended","In a hallway"],a:2,w:"Wall outlet only. Never overnight, unattended or on a power strip."},
+{t:"Lithium-ion",q:"Tent shelters heated with LPG or diesel need…",o:["Nothing extra","An FDNY Letter of No Objection","A police permit","A sprinkler system"],a:1,w:"An FDNY Letter of No Objection."}
+];
+const $=id=>document.getElementById(id);
+const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+let store={};try{store=JSON.parse(localStorage.getItem("f02-known")||"{}")}catch(e){}
+const save=()=>{try{localStorage.setItem("f02-known",JSON.stringify(store))}catch(e){}};
+
+const topics=["All",...new Set(B.map(x=>x.t))];let topic="All",deck=[],i=0;
+$("topics").innerHTML=topics.map(t=>`<button class="chip" aria-pressed="${t===topic}" data-t="${t}">${t}</button>`).join("");
+const build=()=>{deck=B.map((x,k)=>({...x,k})).filter(x=>(topic==="All"||x.t===topic)&&!store[x.k]);i=0;show()};
+const show=()=>{$("fc").classList.remove("flip");const pool=B.filter(x=>topic==="All"||x.t===topic).length,done=pool-deck.length;$("fm").style.width=(pool?done/pool*100:0)+"%";
+  if(!deck.length){$("fcF").innerHTML=`<div class="q">You've got every card in this set.</div><div class="hint">Tap "Reset progress" or pick another topic.</div>`;$("fcB").innerHTML="";$("fcount").textContent=`${done} of ${pool} mastered`;return}
+  const c=deck[i];$("fcF").innerHTML=`<div class="hint">${c.t}</div><div class="q">${c.q}</div><div class="hint">Tap to flip</div>`;$("fcB").innerHTML=`<div class="a">${c.o[c.a]}</div><div class="w">${c.w}</div>`;$("fcount").textContent=`Card ${i+1} of ${deck.length} · ${done} of ${pool} mastered`};
+$("topics").addEventListener("click",e=>{const b=e.target.closest("[data-t]");if(!b)return;topic=b.dataset.t;document.querySelectorAll("#topics .chip").forEach(c=>c.setAttribute("aria-pressed",c.dataset.t===topic));build()});
+$("fc").addEventListener("click",()=>{if(deck.length)$("fc").classList.toggle("flip")});
+$("got").addEventListener("click",()=>{if(!deck.length)return;store[deck[i].k]=1;save();deck.splice(i,1);if(i>=deck.length)i=0;show()});
+$("again").addEventListener("click",()=>{if(!deck.length)return;deck.push(deck.splice(i,1)[0]);if(i>=deck.length)i=0;show()});
+$("prev").addEventListener("click",()=>{if(!deck.length)return;i=(i-1+deck.length)%deck.length;show()});
+$("shuf").addEventListener("click",()=>{shuffle(deck);i=0;show()});
+$("reset").addEventListener("click",()=>{store={};save();build()});
+build();
+
+const qb=$("qbox"),startHTML=qb.innerHTML;let Q=[],n=0,right=0,missed=[],answered=false,timed=false,tleft=0,tid=null,picks=[];
+const fmt=s=>`${Math.floor(s/60)}:${String(s%60).padStart(2,"0")}`;
+const start=(m,t)=>{let pool=shuffle(B.slice());if(m>0)pool=pool.slice(0,m);Q=pool.map(x=>{const ord=shuffle(x.o.map((_,j)=>j));return{...x,o:ord.map(j=>x.o[j]),a:ord.indexOf(x.a)}});n=0;right=0;missed=[];picks=[];timed=!!t;clearInterval(tid);
+  if(timed){tleft=38*60;tid=setInterval(()=>{tleft--;const el=$("tm");if(el)el.textContent=fmt(tleft);if(tleft<=0){clearInterval(tid);for(let k=n;k<Q.length;k++)if(picks[k]===undefined)missed.push(Q[k]);end()}},1000)}ask()};
+const ask=()=>{answered=false;const x=Q[n];qb.innerHTML=`<div class="qtop"><span>Question ${n+1} of ${Q.length}</span><span>${timed?`⏱ <span id="tm">${fmt(tleft)}</span>`:`${right} correct`}</span></div><div class="meter" style="margin:8px 0 0;max-width:none"><i style="width:${n/Q.length*100}%"></i></div><div class="qq">${x.q}</div>${x.o.map((t,j)=>`<button class="opt" data-j="${j}">${t}</button>`).join("")}<div id="qf"></div>`;qb.scrollIntoView({block:"nearest"})};
+const end=()=>{clearInterval(tid);const p=Math.round(right/Q.length*100),pass=p>=70;
+  qb.innerHTML=`<div class="qtop"><span>Results${timed?` · ${fmt(38*60-Math.max(tleft,0))} used`:""}</span><span>${right} of ${Q.length}</span></div><div class="score" style="color:${pass?"var(--ok)":"var(--bad)"}">${p}%</div><h3 style="margin-top:6px">${pass?"That's a pass. Nice work!":"Not yet. You need 70% to pass."}</h3><div class="passbar"><i style="width:${p}%;background:${pass?"var(--ok)":"var(--bad)"}"></i><b></b></div><div class="hint">The line marks 70%, the passing score.</div>${missed.length?`<h3 style="margin-top:18px">Review what you missed</h3><ol class="miss">${missed.map(x=>`<li><b>${x.q}</b><br>${x.o[x.a]}. <span class="mute">${x.w}</span></li>`).join("")}</ol>`:""}<div class="modes">${missed.length?`<button class="btn solid" id="redo">Retry missed (${missed.length})</button>`:""}<button class="btn" id="again2">New test</button></div>`};
+qb.addEventListener("click",e=>{const m=e.target.closest("[data-n]");if(m){start(+m.dataset.n,m.dataset.t);return}
+  const o=e.target.closest(".opt");if(o&&!answered){answered=true;const x=Q[n],j=+o.dataset.j,ok=j===x.a;picks[n]=j;if(ok)right++;else missed.push(x);
+    if(timed){n++;n<Q.length?ask():end();return}
+    qb.querySelectorAll(".opt").forEach((b,k)=>{b.disabled=true;if(k===x.a)b.classList.add("right");else if(k===j)b.classList.add("wrong")});
+    $("qf").innerHTML=`<div class="why"><b style="color:${ok?"var(--ok)":"var(--bad)"}">${ok?"Correct.":"Not quite."}</b> ${x.w}</div><div class="modes"><button class="btn solid" id="nx">${n+1<Q.length?"Next question":"See results"}</button></div>`;$("nx").focus();return}
+  if(e.target.id==="nx"){n++;n<Q.length?ask():end();return}
+  if(e.target.id==="redo"){Q=shuffle(missed.slice());n=0;right=0;missed=[];picks=[];timed=false;ask();return}
+  if(e.target.id==="again2"){qb.innerHTML=startHTML}});
+}
+</script>
+</body>
+</html>
